@@ -18,17 +18,17 @@ Search bugs on Github -> (Need to see what these results return so we can design
 
 ***
 
-Home
+### Home
 ![Home](http://alexaroman.com/wp-content/uploads/2014/03/WebCompatNew1.png)
 
 ***
 
-Bug Report form
+### Bug Report form
 ![Open Report](http://alexaroman.com/wp-content/uploads/2014/03/WebCompat2.png)
 
 ***
 
-Sticky Navigation example
+### Sticky Navigation example
 ![Sticky Nav](http://alexaroman.com/wp-content/uploads/2014/03/StickyNav.png)
 
 
