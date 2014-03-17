@@ -6,7 +6,7 @@ Join us -> Report a bug links to form
 <br>
 Join us -> Fix bugs link to Bugs Ahoy
 <br>
-Join us -> Reach out to Sites needs a CTA - is there an existing page to guide people to?
+Join us -> Reach out to Sites needs a CTA - is there an existing page to guide people to? (mike: possibly we have a guide on the wiki--but we could repurpose that content)
 <br>
 Join us -> Learn more could link to an existing Mozilla space for volunteers OR to an About page
 <br>
