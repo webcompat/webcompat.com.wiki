@@ -17,6 +17,10 @@
 
 ## **Homepage V2** - needs polish
 ![HomepageV2](http://alexaroman.com/wp-content/uploads/2014/04/HomeV2.jpg)
+![Homepage design](http://alexaroman.com/wp-content/uploads/2014/04/WebCompatNewStylesforHome.png)
+
+## **Form**
+![Form](http://alexaroman.com/wp-content/uploads/2014/04/StyleGuide2.png)
 
 ## **Form Submit**  - needs polish
 ![Submit](http://alexaroman.com/wp-content/uploads/2014/04/FormSubmit.png)
