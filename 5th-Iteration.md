@@ -13,17 +13,17 @@
 ***
 
 ## **The Helpful Bug Reporter Goals and Interactions**
-![Bug Reporter interactions](http://alexaroman.com/wp-content/uploads/2014/04/BugReporter.jpg)
+![Bug Reporter interactions](http://alexaromandotcom.files.wordpress.com/2014/04/bugreporter.jpg?w=1272)
 
 ## **Homepage V2** - needs polish
-![HomepageV2](http://alexaroman.com/wp-content/uploads/2014/04/HomeV2.jpg)
-![Homepage design](http://alexaroman.com/wp-content/uploads/2014/04/WebCompatNewStylesforHome.png)
+![HomepageV2](http://alexaromandotcom.files.wordpress.com/2014/04/homev2.jpg?w=1272)
+![Homepage design](http://alexaromandotcom.files.wordpress.com/2014/04/webcompatnewstylesforhome.png?w=1003)
 
 ## **Form**
-![Form](http://alexaroman.com/wp-content/uploads/2014/04/StyleGuide2.png)
+![Form](http://alexaromandotcom.files.wordpress.com/2014/04/styleguide2.png?w=900)
 
 ## **Form Submit**  - needs polish
-![Submit](http://alexaroman.com/wp-content/uploads/2014/04/FormSubmit.png)
+![Submit](http://alexaromandotcom.files.wordpress.com/2014/04/formsubmit.png?w=322)
 
 ## **Thank you page**  - needs polish
-![Thank you](http://alexaroman.com/wp-content/uploads/2014/04/Thankyou.jpg)
+![Thank you](http://alexaromandotcom.files.wordpress.com/2014/04/thankyou.jpg?w=1272)
