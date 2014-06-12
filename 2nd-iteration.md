@@ -2,8 +2,8 @@ A few rough ideas.  Based on the surveys, I think Search is the biggest call to 
 
 I'd like to get a better sense of the content we have to start and how it will grow.  
 
-![Sketch 1](http://alexaroman.com/wp-content/uploads/2014/02/WebCompatWires1.jpg)
+![Sketch 1](http://alexaromandotcom.files.wordpress.com/2014/02/webcompatwires1.jpg?w=1272)
 
-![Sketch 2](http://alexaroman.com/wp-content/uploads/2014/02/WebCompatWires2.jpg)
+![Sketch 2](http://alexaromandotcom.files.wordpress.com/2014/02/webcompatwires2.jpg?w=1272)
 
-![Sketches 3-5](http://alexaroman.com/wp-content/uploads/2014/02/WebCompatWires3.jpg)
+![Sketches 3-5](http://alexaromandotcom.files.wordpress.com/2014/02/WebCompatWires3.jpg?w=1272))
