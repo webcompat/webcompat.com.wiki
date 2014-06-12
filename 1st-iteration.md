@@ -6,6 +6,6 @@ Here are some super loose ideas for the next pass.  I'm interested to hear some 
 
 This first idea I did in mobile and the second I did web, but we would obviously design/build responsively as Mike has already done.
 
-![Idea A for next iteration](http://alexaromandotcom.files.wordpress.com/2013/12/WireforNextIterationA.jpg)
+![Idea A for next iteration](http://alexaromandotcom.files.wordpress.com/2013/12/wirefornextiterationa.jpg?w=1272)
 
-![Idea B for next iteration](http://alexaromandotcom.files.wordpress.com/2013/12/WireforNextIterationB.jpg)
+![Idea B for next iteration](https://alexaromandotcom.files.wordpress.com/2013/12/wirefornextiterationb.jpg)
