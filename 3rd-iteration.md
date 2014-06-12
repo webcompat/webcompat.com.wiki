@@ -4,10 +4,10 @@ Themes
 * Light (illumination, enlighten, beacon, signal, guidance) 
 * Intersection (pathway, convergence, connection, join, pair)
 
-![Light](http://alexaroman.com/wp-content/uploads/2014/02/WebCompatStyle_Light.jpg)
+![Light](http://alexaromandotcom.files.wordpress.com/2014/02/webcompatstyle_light.jpg?w=1020)
 
-![Tension](http://alexaroman.com/wp-content/uploads/2014/02/WebCompatStyle_Tension.jpg)
+![Tension](http://alexaromandotcom.files.wordpress.com/2014/02/webcompatstyle_tension.jpg?w=1020)
 
-![Progress](http://alexaroman.com/wp-content/uploads/2014/02/WebCompatStyle_Progress.jpg)
+![Progress](http://alexaromandotcom.files.wordpress.com/2014/02/webcompatstyle_progress.jpg?w=1020)
 
 Pinterest board: [pinterest.com/calexity/compatibility/](http://www.pinterest.com/calexity/compatibility/)
