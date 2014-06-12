@@ -6,4 +6,4 @@ I'd like to get a better sense of the content we have to start and how it will g
 
 ![Sketch 2](http://alexaromandotcom.files.wordpress.com/2014/02/webcompatwires2.jpg?w=1272)
 
-![Sketches 3-5](http://alexaromandotcom.files.wordpress.com/2014/02/WebCompatWires3.jpg?w=1272)
+![Sketches 3-5](http://alexaromandotcom.files.wordpress.com/2014/02/webcompatwires3.jpg?w=1272)
