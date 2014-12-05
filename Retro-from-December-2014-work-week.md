@@ -6,7 +6,7 @@ Yellow are things that need to change
 Blue is actions to take to improve the project
 
 We will:
-* change the way we handle anonymous reports (to improve their relevancy)
+* change the way we handle anonymous reports [Issue 457](https://github.com/webcompat/webcompat.com/issues/457(to improve their relevancy)
 * rethink the way we talk about contributors on the homepage in an effort to get more! [Issue 455](https://github.com/webcompat/webcompat.com/issues/455)
 * (Alexa will) create a static style guide [Issue 311](https://github.com/webcompat/webcompat.com/issues/311)
 * investigate adding screenshots to the webcompat browser extensions [Issue 452](https://github.com/webcompat/webcompat.com/issues/452)
