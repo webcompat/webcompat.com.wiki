@@ -7,16 +7,16 @@ Blue is actions to take to improve the project
 
 We will:
 * change the way we handle anonymous reports (to improve their relevancy)
-* rethink the way we talk about contributors on the homepage in an effort to get more!
-* (Alexa will) create a static style guide
+* rethink the way we talk about contributors on the homepage in an effort to get more! (https://github.com/webcompat/webcompat.com/issues/455)
+* (Alexa will) create a static style guide (https://github.com/webcompat/webcompat.com/issues/311)
 * investigate adding screenshots to the webcompat browser extensions (https://github.com/webcompat/webcompat.com/issues/452)
-* set up an automated header test
-* create our own local copy of data
-* think more about our communication strategy (PR, blog, Twitter, A List Apart, Smashing...)
-* write a more public blog post
-* fix the label mess both in Github and in the UI
-* (Mike will) document the code architecture
-* make performance a priority
-* make a plan to recruit volunteers (talks, workshops, etc)
+* set up an automated header test (https://github.com/webcompat/webcompat.com/issues/453)
+* create our own local copy of data (https://github.com/webcompat/webcompat.com/milestones/Local%20DB%20of%20all%20issues%20%28for%20backup%20only%29)
+* think more about our communication strategy (PR, blog, Twitter, A List Apart, Smashing...) (https://github.com/webcompat/webcompat.com/issues/455)
+* write a more public blog post (https://github.com/webcompat/webcompat.com/issues/455)
+* fix the label mess both in Github and in the UI (https://github.com/webcompat/webcompat.com/milestones/Make%20labels%20more%20useful)
+* (Mike will) document the code architecture (https://github.com/webcompat/webcompat.com/issues/456)
+* make performance a priority (https://github.com/webcompat/webcompat.com/issues/454)
+* make a plan to recruit volunteers (talks, workshops, etc) (https://github.com/webcompat/webcompat.com/issues/455)
 
 ![Retro post-it board](http://oi62.tinypic.com/28wlrc.jpg)
