@@ -1,4 +1,4 @@
-## Paris Work Week
+### Date
 
 September 28 - October 2nd, 2015.
 
