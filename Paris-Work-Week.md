@@ -14,5 +14,7 @@ https://wiki.mozilla.org/Paris
 ### Agenda Items
 
 * Testing: how to make it better, how to make it quicker for Japan
-* UI design: http://firefox-dev.tools/ for inspiration
+* UI design: <http://firefox-dev.tools/> for inspiration
 * Retrospective: What's not working? What's working?
+* Logging Capabilities <https://github.com/webcompat/webcompat.com/issues/245>
+* Spam/Abuse strategies fighting
