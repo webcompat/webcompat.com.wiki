@@ -21,6 +21,6 @@ https://wiki.mozilla.org/Paris
 * Logging Capabilities <https://github.com/webcompat/webcompat.com/issues/245>
 * Spam/Abuse strategies fighting <https://github.com/webcompat/webcompat.com/issues/694>
 * Reduce JS dependency on real content, Use JS to improve User Experience
-* Normalise and and add a style guide (markup, js, css)
+* Normalise and add a style guide (markup, js, css)
 * API, error management. Abort and flask best practices. <http://flask.pocoo.org/docs/0.10/patterns/apierrors/>
 * Microsoft TheWebJustWorks feedback about webcompat.com
