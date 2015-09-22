@@ -26,3 +26,5 @@ https://wiki.mozilla.org/Paris
 * API, error management. Abort and flask best practices. <http://flask.pocoo.org/docs/0.10/patterns/apierrors/>
 * Microsoft TheWebJustWorks feedback about webcompat.com
 * SSL type bugs and contact effort.
+* Outreach, how do we scale and how can we train others?
+* Revisit boring team logistics (Team meeting times, 1:1s, etc)
