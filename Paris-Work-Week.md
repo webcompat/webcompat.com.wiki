@@ -25,3 +25,4 @@ https://wiki.mozilla.org/Paris
 * Normalise and add a style guide (markup, js, css)
 * API, error management. Abort and flask best practices. <http://flask.pocoo.org/docs/0.10/patterns/apierrors/>
 * Microsoft TheWebJustWorks feedback about webcompat.com
+* SSL type bugs and contact effort.
