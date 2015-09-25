@@ -11,6 +11,7 @@ https://wiki.mozilla.org/Paris
 * Karl Dubost
 * Mike Taylor
 * Guillaume Démésy
+* Hallvord Steen
 
 ### Agenda Items
 
