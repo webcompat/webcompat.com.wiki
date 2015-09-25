@@ -28,3 +28,4 @@ https://wiki.mozilla.org/Paris
 * SSL type bugs and contact effort.
 * Outreach, how do we scale and how can we train others?
 * Revisit boring team logistics (Team meeting times, 1:1s, etc)
+* Q4+ goals
