@@ -17,11 +17,11 @@ https://wiki.mozilla.org/Paris
 
 #### Monday
 
-* How to build Firefox + Try, etc.
-* Agenda Planning
-* Testing webcompat.com improvements
+* ✔︎ How to build Firefox + Try, etc.
+* ✔︎ Agenda Planning
+* ✔︎ Testing webcompat.com improvements
 * Abort + error management (errors.py?)
-* Boring team logistics
+* ✔︎ Boring team logistics
   * Minutes (+ bug summary?) on wiki
   * How to run meetings
   * Team + personal goals/milestones
