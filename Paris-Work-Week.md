@@ -13,7 +13,49 @@ https://wiki.mozilla.org/Paris
 * Guillaume Démésy
 * Hallvord Steen
 
-### Agenda Items
+### Organized List
+
+#### Monday
+
+* How to build Firefox + Try, etc.
+* Agenda Planning
+* Testing webcompat.com improvements
+* Abort + error management (errors.py?)
+* Boring team logistics
+  * Minutes (+ bug summary?) on wiki
+  * How to run meetings
+  * Team + personal goals/milestones
+  * Revisit time of meetings/1:1s
+
+#### Tuesday
+
+* Logging capabilities for webc
+* Spam abuse
+* Scaling outreach + training
+* Discuss other evangelism needs (RC4, Desktop, etc.)
+* TEAM BUILDING lol
+
+#### Wednesday
+(With Guillaume, to email Alexa about schedule)
+* What's working, not working
+* Look at Microsoft (TheWebJustWorks) feedback on site
+* JS dependencies + UX
+* Styleguide
+* UI + UX improvements
+* Issues + milestone priorization (w/ waffle)
+
+#### Thursday
+(With Guillaume) 
+(Karl at ParisWeb) 
+* Moar UI webc
+* stuff
+
+#### Friday
+(Karl at ParisWeb)
+(Hallvord leaving in afternoon)
+* more stuff
+
+### Old List
 
 * Testing: how to make it better, how to make it quicker for Japan
   * Mocking?
@@ -30,3 +72,4 @@ https://wiki.mozilla.org/Paris
 * Outreach, how do we scale and how can we train others?
 * Revisit boring team logistics (Team meeting times, 1:1s, etc)
 * Q4+ goals
+* Compat spec stuff
