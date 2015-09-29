@@ -15,14 +15,19 @@
 ### ✔︎ How to build Firefox + Try, etc.
 ### ✔︎ Agenda Planning
 ### ✔︎ Testing webcompat.com improvements
+
 * 🔨[Mocking](https://github.com/webcompat/webcompat.com/issues/712) 
 * 🔨[tests setup/teardown](https://github.com/webcompat/webcompat.com/issues/711)
+
 ### ✔︎ Boring team logistics
+
 * Minutes (+ bug summary?) on wiki
 * How to run meetings
 * Team + personal goals/milestones
 * Revisit time of meetings/1:1s
+
 #### Minutes:
+
 Weekly meetings. Originally Karl was running the agenda. 
 He stopped to see if others would step in. Mostly that 
 didn't happen (though Mike sometimes puts in agenda 
@@ -38,12 +43,15 @@ through certain issues, as a sort of triage. :+1:
 * Abort + error management (errors.py?) See [issue 713](https://github.com/webcompat/webcompat.com/issues/713)
 ### ✔︎ Pairing device for Remote WIFI debugging
 ### ✔︎ Logging capabilities for webc
+
 #### Minutes
 The system is here, it's usable. We could for example at a first step, use it to log domain names of issues in sqlite db. So we could use that for feeds by domain name and for addons to know if a domain name has been reported already.
 
 ### ✔︎ Spam abuse:
+
 #### Minutes
 not that much spam, we had a couple at the beginning and then the facebook for the last couple of weeks.
+
 ##### Some suggestions:
 * rel='nofollow'
 * block fb.com
