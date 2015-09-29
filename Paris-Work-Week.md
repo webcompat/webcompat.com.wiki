@@ -1,93 +1,80 @@
-### Date
+* Date: September 28 - October 2nd, 2015.
+* Location: https://wiki.mozilla.org/Paris
 
-September 28 - October 2nd, 2015.
-
-### Location
-
-https://wiki.mozilla.org/Paris
-
-### Attendees
+# Attendees
 
 * Karl Dubost
 * Mike Taylor
 * Guillaume Démésy
 * Hallvord Steen
 
-### Organized List
+# Organized Schedule
 
-#### Monday
+## Monday
 
-* ✔︎ How to build Firefox + Try, etc.
-* ✔︎ Agenda Planning
-* ✔︎ Testing webcompat.com improvements
-  * 🔨[Mocking](https://github.com/webcompat/webcompat.com/issues/712) 
-  * 🔨[tests setup/teardown](https://github.com/webcompat/webcompat.com/issues/711)
-* ✔︎ Boring team logistics
-  * Minutes (+ bug summary?) on wiki
-  * How to run meetings
-  * Team + personal goals/milestones
-  * Revisit time of meetings/1:1s
-```
-Minutes:
+### ✔︎ How to build Firefox + Try, etc.
+### ✔︎ Agenda Planning
+### ✔︎ Testing webcompat.com improvements
+* 🔨[Mocking](https://github.com/webcompat/webcompat.com/issues/712) 
+* 🔨[tests setup/teardown](https://github.com/webcompat/webcompat.com/issues/711)
+### ✔︎ Boring team logistics
+* Minutes (+ bug summary?) on wiki
+* How to run meetings
+* Team + personal goals/milestones
+* Revisit time of meetings/1:1s
+#### Minutes:
 Weekly meetings. Originally Karl was running the agenda. 
 He stopped to see if others would step in. Mostly that 
 didn't happen (though Mike sometimes puts in agenda 
 items because he's super cool :cool: :sunglasses:. 
 Hallvord suggested using our meeting time to talk 
 through certain issues, as a sort of triage. :+1: 
-```
-    * TODO: Karl to investigate sending a weekly email of bugs that have been closed for the previous week for the compatibility mailing list. 
-    * TODO: Consider semi-regular project meeting updates about bug successes (again), but also to point out issues that we need help with, especially for contacting.
 
-#### Tuesday
-##### leftover
+* TODO: Karl to investigate sending a weekly email of bugs that have been closed for the previous week for the compatibility mailing list. 
+* TODO: Consider semi-regular project meeting updates about bug successes (again), but also to point out issues that we need help with, especially for contacting.
+
+## Tuesday
+### leftover
 * Abort + error management (errors.py?) See [issue 713](https://github.com/webcompat/webcompat.com/issues/713)
-
-##### schedule
-* ✔︎ Pairing device for Remote WIFI debugging
-* ✔︎ Logging capabilities for webc
-```
+### ✔︎ Pairing device for Remote WIFI debugging
+### ✔︎ Logging capabilities for webc
+#### Minutes
 The system is here, it's usable. We could for example at a first step, use it to log domain names of issues in sqlite db. So we could use that for feeds by domain name and for addons to know if a domain name has been reported already.
-```
-* ✔︎ Spam abuse:
-```
-not that much spam
-we had a couple at the beginning
-and then the facebook for the last couple of weeks.
 
-Some suggestions:
+### ✔︎ Spam abuse:
+#### Minutes
+not that much spam, we had a couple at the beginning and then the facebook for the last couple of weeks.
+##### Some suggestions:
 * rel='nofollow'
 * block fb.com
 * update privacy policy to mention recording IP, timestamp, URI for spam control purposes
 * set up service to delete logs older than 14 days
 * consider emailing logs, privacy implications
 * log the info via flask
-```
-* Scaling outreach + training
-* Discuss other evangelism needs (RC4, Desktop, etc.)
-* TEAM BUILDING lol
 
-#### Wednesday
+### Scaling outreach + training
+### Discuss other evangelism needs (RC4, Desktop, etc.)
+### TEAM BUILDING lol
+
+## Wednesday
 (With Guillaume, to email Alexa about schedule)
-* What's working, not working
-* Look at Microsoft (TheWebJustWorks) feedback on site
-* JS dependencies + UX
-* Styleguide
-* UI + UX improvements
-* Issues + milestone priorization (w/ waffle)
+### What's working, not working
+### Look at Microsoft (TheWebJustWorks) feedback on site
+### JS dependencies + UX
+### Styleguide
+### UI + UX improvements
+### Issues + milestone priorization (w/ waffle)
 
-#### Thursday
-(With Guillaume) 
-(Karl at ParisWeb) 
-* Moar UI webc
-* stuff
+## Thursday
+(With Guillaume and Karl at ParisWeb) 
+### Moar UI webc
+### stuff
 
-#### Friday
-(Karl at ParisWeb)
-(Hallvord leaving in afternoon)
-* more stuff
+## Friday
+(Karl at ParisWeb and Hallvord leaving in afternoon)
+### more stuff
 
-### Old List
+## Old List
 
 * Testing: how to make it better, how to make it quicker for Japan
   * Mocking?
