@@ -27,9 +27,17 @@ https://wiki.mozilla.org/Paris
   * How to run meetings
   * Team + personal goals/milestones
   * Revisit time of meetings/1:1s
-    Minutes:
-    Weekly meetings. Originally Karl was running the agenda. He stopped to see if others would step in. Mostly that didn't happen (though Mike sometimes puts in agenda items because he's super cool :cool: :sunglasses:. Hallvord suggested using our meeting time to talk through certain issues, as a sort of triage. :+1: TODO: Karl to investigate sending a weekly email of bugs that have been closed for the previous week for the compatibility mailing list. TODO: Consider semi-regular project meeting updates about bug successes (again), but also to point out issues that we need help with, especially for contacting.
-
+```
+Minutes:
+Weekly meetings. Originally Karl was running the agenda. 
+He stopped to see if others would step in. Mostly that 
+didn't happen (though Mike sometimes puts in agenda 
+items because he's super cool :cool: :sunglasses:. 
+Hallvord suggested using our meeting time to talk 
+through certain issues, as a sort of triage. :+1: 
+```
+    * TODO: Karl to investigate sending a weekly email of bugs that have been closed for the previous week for the compatibility mailing list. 
+    * TODO: Consider semi-regular project meeting updates about bug successes (again), but also to point out issues that we need help with, especially for contacting.
 
 #### Tuesday
 ##### leftover
