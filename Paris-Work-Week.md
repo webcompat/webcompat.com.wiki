@@ -35,7 +35,7 @@ https://wiki.mozilla.org/Paris
 ##### leftover
 * Abort + error management (errors.py?) See [issue 713](https://github.com/webcompat/webcompat.com/issues/713)
 
-#### schedule
+##### schedule
 * ✔︎ Pairing device for Remote WIFI debugging
 * Logging capabilities for webc
 * Spam abuse
