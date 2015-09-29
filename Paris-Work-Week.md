@@ -20,15 +20,20 @@ https://wiki.mozilla.org/Paris
 * ✔︎ How to build Firefox + Try, etc.
 * ✔︎ Agenda Planning
 * ✔︎ Testing webcompat.com improvements
-* Abort + error management (errors.py?)
+  * 🔨[Mocking](https://github.com/webcompat/webcompat.com/issues/712) 
+  * 🔨[tests setup/teardown](https://github.com/webcompat/webcompat.com/issues/711)
 * ✔︎ Boring team logistics
   * Minutes (+ bug summary?) on wiki
   * How to run meetings
   * Team + personal goals/milestones
   * Revisit time of meetings/1:1s
 
-#### Tuesday
 
+#### Tuesday
+##### leftover
+* Abort + error management (errors.py?)
+
+* ✔︎ Pairing device for Remote WIFI debugging
 * Logging capabilities for webc
 * Spam abuse
 * Scaling outreach + training
