@@ -44,7 +44,9 @@ if we have past contributors for that country.
 ## Tuesday
 ### leftover
 * Abort + error management (errors.py?) See [issue 713](https://github.com/webcompat/webcompat.com/issues/713)
+
 ### ✔︎ Pairing device for Remote WIFI debugging
+
 ### ✔︎ Logging capabilities for webc
 
 #### Minutes
