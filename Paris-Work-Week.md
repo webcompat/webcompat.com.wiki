@@ -60,7 +60,7 @@ not that much spam, we had a couple at the beginning and then the facebook for t
 * consider emailing logs, privacy implications
 * log the info via flask
 
-### Scaling outreach + training
+### ✔︎ Scaling outreach + training
 Should we reach out the participation team for their help? George roJustOneTer
 Do we want regular contributors or do we want contributing opportunities (as in one time help)?
 We have not done a very good job at training. 
@@ -71,8 +71,13 @@ Hallvord is playing with OBS. We might end up to do some recordings livestream.
 * TODO: I contacted site buttons. It will switch labels. It will say thank you. It will record statistics. I will offer a reminder option. This needs to be multiple tasks, it will lead to a personal dashboard.
 
 
-### Discuss other evangelism needs (RC4, Desktop, etc.)
-### TEAM BUILDING lol
+### ✔︎ Discuss other evangelism needs (RC4, Desktop, etc.)
+TODO: Mike Taylor will contact people from the security team to discuss about the outreach issues once SSL, RC4, etc bugs are landing in Tech Evangelism.
+
+### TEAM BUILDING
+
+(Outside activity + discussions)
+
 
 ## Wednesday
 (With Guillaume, to email Alexa about schedule)
