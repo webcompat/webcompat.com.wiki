@@ -37,8 +37,24 @@ https://wiki.mozilla.org/Paris
 
 ##### schedule
 * ✔︎ Pairing device for Remote WIFI debugging
-* Logging capabilities for webc
-* Spam abuse
+* ✔︎ Logging capabilities for webc
+```
+The system is here, it's usable. We could for example at a first step, use it to log domain names of issues in sqlite db. So we could use that for feeds by domain name and for addons to know if a domain name has been reported already.
+```
+* ✔︎ Spam abuse:
+```
+not that much spam
+we had a couple at the beginning
+and then the facebook for the last couple of weeks.
+
+Some suggestions:
+* rel='nofollow'
+* block fb.com
+* update privacy policy to mention recording IP, timestamp, URI for spam control purposes
+* set up service to delete logs older than 14 days
+* consider emailing logs, privacy implications
+* log the info via flask
+```
 * Scaling outreach + training
 * Discuss other evangelism needs (RC4, Desktop, etc.)
 * TEAM BUILDING lol
