@@ -61,6 +61,16 @@ not that much spam, we had a couple at the beginning and then the facebook for t
 * log the info via flask
 
 ### Scaling outreach + training
+Should we reach out the participation team for their help? George roJustOneTer
+Do we want regular contributors or do we want contributing opportunities (as in one time help)?
+We have not done a very good job at training. 
+Hallvord is playing with OBS. We might end up to do some recordings livestream. 
+
+
+* TODO: Karl will contact past contributors for issues/good things with needscontact and contacting
+* TODO: I contacted site buttons. It will switch labels. It will say thank you. It will record statistics. I will offer a reminder option. This needs to be multiple tasks, it will lead to a personal dashboard.
+
+
 ### Discuss other evangelism needs (RC4, Desktop, etc.)
 ### TEAM BUILDING lol
 
