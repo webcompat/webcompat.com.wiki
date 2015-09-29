@@ -34,6 +34,9 @@ didn't happen (though Mike sometimes puts in agenda
 items because he's super cool :cool: :sunglasses:. 
 Hallvord suggested using our meeting time to talk 
 through certain issues, as a sort of triage. :+1: 
+We can also do country-specific meetings, triage bugs
+for a specific country - perhaps invite special guests
+if we have past contributors for that country.
 
 * TODO: Karl to investigate sending a weekly email of bugs that have been closed for the previous week for the compatibility mailing list. 
 * TODO: Consider semi-regular project meeting updates about bug successes (again), but also to point out issues that we need help with, especially for contacting.
