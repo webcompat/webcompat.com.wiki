@@ -60,7 +60,7 @@ not that much spam, we had a couple at the beginning and then the facebook for t
 ##### Some suggestions:
 * rel='nofollow'
 * block fb.com
-* update privacy policy to mention recording IP, timestamp, URI for spam control purposes
+* ✔︎ update privacy policy to mention recording IP, timestamp, URI for spam control purposes (Issue #705)
 * set up service to delete logs older than 14 days
 * consider emailing logs, privacy implications
 * log the info via flask
