@@ -109,10 +109,6 @@ Microsoft seems not that much interested in fixing website bugs for Web Compatib
 ** What would be cool? **
 * A bot that automatically outreach's to a sites support alias, web form. 
 
-
-### What's working, not working
-### JS dependencies + UX
-### Styleguide
 ### UI + UX improvements
 
 * #646 It would be indeed interesting to kill the thanks page and add a thanks and next step contributions. 
@@ -126,6 +122,9 @@ Microsoft seems not that much interested in fixing website bugs for Web Compatib
 * #637 move the labels editor at the bottom. Be smart about the layout when opening when at the bottom. 
 * #681 highlight for Drag and drop. Spinner inside the comment. Button inside the comment. 
 
+### What's working, not working
+### JS dependencies + UX
+### Styleguide
 ### Issues + milestone priorization (w/ waffle)
 
 ## Thursday
