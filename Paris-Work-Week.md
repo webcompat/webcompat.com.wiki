@@ -118,8 +118,11 @@ Microsoft seems not that much interested in fixing website bugs for Web Compatib
 * #646 It would be indeed interesting to kill the thanks page and add a thanks and next step contributions. 
 * #571 We keep "Bug reporting for the internet." Looking at the search from Apple home page right now, could be a way to do it. We should do testing for "Report bug" if it's obvious or not. 
 * #545 "labels" to remove. Title font size smaller. Remove issue. @magsout / @karlcow proposes a layout.
-* #510 Let's fix the dashboard issue first #432. And then we can do this filter. The icon button is becoming a "My dashboard + Sign out" the way github does. 
-
+* #510 Let's fix the dashboard issue first #442. And then we can do this filter. The icon button is becoming a "My dashboard + Sign out" the way github does. 
+* #501 linking bugs. Hallvord to do it
+* #482 Let's pick up colors for browser. and 1 for status. todo by @magsout 
+* #445 Depends on #442. We'll do later once it's done.
+* #442 Dashboard
 
 ### Issues + milestone priorization (w/ waffle)
 
