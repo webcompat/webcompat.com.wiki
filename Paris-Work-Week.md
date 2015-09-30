@@ -86,8 +86,31 @@ TODO: Mike Taylor will contact people from the security team to discuss about th
 
 ## Wednesday
 (With Guillaume, to email Alexa about schedule)
-### What's working, not working
+
+* this morning hacking a bit on errors in Flask and JS
+* Guillaume arrived
+* Mike went through the agenda
+
 ### Look at Microsoft (TheWebJustWorks) feedback on site
+Microsoft seems not that much interested in fixing website bugs for Web Compatibility with IE. They are focusing on Edge. They gave us feedback
+
+**What is missing**:
+* lack of priority, severity, site ranking. We like the idea of adding prioritization at the triage level. Needs work on how it should work #715
+* Platform specs: Hard because we do not necessary report from the tool where the issue is happening but interesting.
+* Voting Systems: Agreed to track the number of issues reported for the same domain.
+* Edge labels. See issue #707 Need to update the bot parser.
+* Connectivity with engineers. A way for site devs to follow up what's happening for domain names.
+
+** What works/doesn't work ***
+* webcompat.com landing page is great
+* social|user interaction 
+* Pinging MS if the issues are for everyone. Not useful.
+
+** What would be cool? **
+* A bot that automatically outreach's to a sites support alias, web form. 
+
+
+### What's working, not working
 ### JS dependencies + UX
 ### Styleguide
 ### UI + UX improvements
