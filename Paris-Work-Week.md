@@ -58,12 +58,12 @@ The system is here, it's usable. We could for example at a first step, use it to
 not that much spam, we had a couple at the beginning and then the facebook for the last couple of weeks.
 
 ##### Some suggestions:
-* rel='nofollow'
+* rel='nofollow' #716
 * block fb.com
 * ✔︎ update privacy policy to mention recording IP, timestamp, URI for spam control purposes (Issue #705)
-* set up service to delete logs older than 14 days
-* consider emailing logs, privacy implications
-* log the info via flask
+* set up service to delete logs older than 14 days #717
+* consider emailing logs, privacy implications 
+* log the info via flask #719
 
 ### ✔︎ Scaling outreach + training
 Should we reach out the participation team for their help? George roJustOneTer
