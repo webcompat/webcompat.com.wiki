@@ -123,6 +123,8 @@ Microsoft seems not that much interested in fixing website bugs for Web Compatib
 * #482 Let's pick up colors for browser. and 1 for status. todo by @magsout 
 * #445 Depends on #442. We'll do later once it's done.
 * #442 Dashboard
+* #637 move the labels editor at the bottom. Be smart about the layout when opening when at the bottom. 
+* #681 highlight for Drag and drop. Spinner inside the comment. Button inside the comment. 
 
 ### Issues + milestone priorization (w/ waffle)
 
