@@ -133,7 +133,7 @@ Microsoft seems not that much interested in fixing website bugs for Web Compatib
 ### stuff
 
 ## Friday
-(Karl at ParisWeb and Hallvord leaving in afternoon)
+(Karl at ParisWeb and Hallvord leaving in morning)
 ### more stuff
 
 ## Old List
