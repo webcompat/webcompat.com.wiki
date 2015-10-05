@@ -85,7 +85,7 @@ TODO: Mike Taylor will contact people from the security team to discuss about th
 
 
 ## Wednesday
-(With Guillaume, to email Alexa about schedule)
+(With Guillaume)
 
 * this morning hacking a bit on errors in Flask and JS
 * Guillaume arrived
@@ -129,12 +129,12 @@ Microsoft seems not that much interested in fixing website bugs for Web Compatib
 
 ## Thursday
 (With Guillaume and Karl at ParisWeb) 
-### Moar UI webc
-### stuff
+### Hacking on GitHub issues
+* Lots of things got done
 
 ## Friday
 (Karl at ParisWeb and Hallvord leaving in morning)
-### more stuff
+### More Hacking on GitHub issues
 
 ## Old List
 
