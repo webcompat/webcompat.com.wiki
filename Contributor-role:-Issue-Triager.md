@@ -11,7 +11,7 @@ Once we figure out what the issue is (or might be), we do a few things:
 * Close the issue (sometimes because there's not enough info to proceed, 
 or we can't reproduce)
 * Close the issue as a dupe of another issue (search helps with this)
-* Try to reproduce the bug
+* Try to reproduce the bug. If you can reproduce it, add the "needsdiagnosis" label.
 * Describe the issue in issue comments, and if we're ready for someone 
 to do site outreach change the label from "needsdiagnosis" to 
 "needscontact".
