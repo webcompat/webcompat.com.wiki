@@ -11,7 +11,7 @@ The bugs on webcompat.com follow these stages:
    We try to understand technically what the bug is about. Client/Server side. JS, CSS, HTTP, HTML, video? And probably explain how it could be fixed. Switching to needscontact.
 
 4. Contacts Search:
-   One of the hard task is to find the right contact. It can sometimes be a developer inside the company, sometimes the project manager, sometimes the client of a Web agency, etc. Switching to contactready.
+   One of the hard tasks is to find the right contact. It can sometimes be a developer inside the company, sometimes the project manager, sometimes the client of a Web agency, etc. Switching to contactready.
    Check everything in https://webcompat.com/contributors#outreach it explains a lot. Ask for more details. 
 
 5. Contacting:
