@@ -18,6 +18,13 @@ to do site outreach change the label from "needsdiagnosis" to
 * Find the underlying bug in Bugzilla/Gecko and link them (we can 
 explain how to do this).
 
+Here are a few sample issues to give you an idea of the kind of work we do:
+
+* https://github.com/webcompat/web-bugs/issues/1267
+* https://github.com/webcompat/web-bugs/issues/2231
+* https://github.com/webcompat/web-bugs/issues/1483
+
+
 The secret to how this all works is webcompat.com is a frontend to 
 GitHub issues:
 
