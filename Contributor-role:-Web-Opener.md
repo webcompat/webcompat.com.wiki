@@ -26,9 +26,9 @@ For the Web Opener,
 
 4, 5 and 6 are super important. Basically:
 
-https://webcompat.com/issues?stage=needscontact
-https://webcompat.com/issues?stage=contactready
-https://webcompat.com/issues?stage=sitewait
+* https://webcompat.com/issues?stage=needscontact
+* https://webcompat.com/issues?stage=contactready
+* https://webcompat.com/issues?stage=sitewait
 
 Sitewait has plenty of backlog currently and it's good to clean that too. ^_^
 
