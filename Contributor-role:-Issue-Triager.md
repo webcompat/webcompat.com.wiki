@@ -4,7 +4,7 @@ Android specific, etc), or website bug (JS framework, buggy code, UA sniffing, s
 Good places to start are: 
 
 * [Issues that need diagnosis](https://webcompat.com/issues?page=1&per_page=50&state=open&stage=needsdiagnosis&sort=created&direction=desc)
-* [New (untriaged) issues](https://webcompat.com/issues?page=1&per_page=50&state=open&stage=new&sort=created&direction=desc)
+* [New issues that need triage](https://webcompat.com/issues?page=1&per_page=50&state=open&stage=needstriage&sort=created&direction=desc)
 
 Once we figure out what the issue is (or might be), we do a few things:
 
