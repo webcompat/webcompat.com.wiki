@@ -8,5 +8,4 @@
 ![wc-sitemap](https://cloud.githubusercontent.com/assets/4382193/21937526/a373874c-d96c-11e6-9fb2-b6ecad47325a.jpg)
 
 # Competitive Analysis Overview
-![competitive-overview](https://cloud.githubusercontent.com/assets/4382193/21937529/a55f0e5a-d96c-11e6-823d-a3b1e07f0bf8.jpg)
-
+![wc-comp-analysis](https://cloud.githubusercontent.com/assets/4382193/22045985/9dbd8280-dcd2-11e6-9ddc-03a7018e8ff6.jpg)
