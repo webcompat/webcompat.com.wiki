@@ -19,6 +19,8 @@ While the tests are running, you can see failures both in the terminal and in th
 
 * For the free BrowserStack account, there is a limit of running 2 tests in parallel. In the intern config file (currently browserstack.js), you could create a test grid with 6 different test environments but BrowserStack will run tests 3x.
 
+* FWIW I have some feeling that a bunch of the locally failing tests (even w/o BrowserStack) have some timing issue involved. Also that a bunch of the failing tests (specific to travis) have some missing fixture file issue involved. So if those can be cleaned up, I believe a good majority of failing tests will be resolved.
+
 ### Resources
 
 * There is a new BrowserStack account with owner: webcompat_at_gmail.com
