@@ -2,13 +2,21 @@ placeholder: for questions during outreachy internship
 
 ### Webcompat
 
+#### General
+
 * For the typical types of issues reported, what are the breakdowns (like rough percentages)?
 * What is the typical breakdown of issues which are user error (or fixed by user education) vs requiring changes to the browser?
 * Do the people who work on public webcompat also work for other browsers? (or how do people who work on webcompat communicate with people who work for other browsers?)
 
+#### Technical
+
+* Work week discussion topic: field validation (request by Ola)
+  * Ex Why does the app currently expect that when a user selects the #description text area, required field validation should occur for the Problem Type (radio buttons) field?
+
+https://github.com/webcompat/webcompat.com/blob/master/tests/functional/reporting-non-auth.js#L169
+
 ### Misc
 
-* Where is the web going? What technologies or use cases are driving major changes to the web?
 
 ### Random
 
