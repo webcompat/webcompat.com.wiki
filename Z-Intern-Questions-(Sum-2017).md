@@ -9,7 +9,7 @@ placeholder: for questions during outreachy internship
 * Do the people who work on public webcompat also work for other browsers? (or how do people who work on webcompat communicate with people who work for other browsers?)
 * Do webcompat engineers also work on the browser code?
 * What are some typical challenges of troubleshooting webcompat issues (from a webcompat engineer perspective)?
-* Is one of the goals of this site to attract contributors who are interested in becoming webcompat engineers? What are the min requirements expected of a entry level webcompat engineer?
+* Is one of the goals of this site to attract contributors who are interested in becoming webcompat engineers? 
 
 #### Technical
 
