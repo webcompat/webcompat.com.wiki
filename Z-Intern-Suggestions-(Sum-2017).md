@@ -19,12 +19,14 @@ git checkout -b master upstream/master
 (assumes you've already run npm install at some previous point in time but package.json was updated afterward for a node module; ex some dependency was upgraded)
 
 `rm -rf node_modules`
+
 (note from miketaylr)
 
 **How to squash commits**
 (before making a PR)
 
 https://wiki.mozilla.org/Web_Testing/Automation/CodeReviewProcess#Squashing_commits_before_merging_a_feature_branch
+
 (from Mozilla WebQA)
 
 
