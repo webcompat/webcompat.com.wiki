@@ -5,7 +5,8 @@ placeholder: for change suggestions during outreachy internship
 #### Git for contributors
 
 (assumes pushing branches to a forked repo and upstream points to master on webcompat/webcompat.com)
-*How to sync with webcompat/webcompat.com master if you get out of sync*
+
+**How to sync with webcompat/webcompat.com master if you get out of sync**
 ```
 git checkout -b backup master
 git fetch upstream
@@ -14,6 +15,11 @@ git checkout -b master upstream/master
 ```
 (notes from karlcow comment)
 
+**How to update node modules**
+(assumes you've already run npm install at some previous point in time but package.json was updated afterward for a node module; ex some dependency was upgraded)
+
+`rm -rf node_modules`
+(note from miketaylr)
 
 
 ### Tech
