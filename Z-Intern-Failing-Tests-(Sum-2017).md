@@ -1,6 +1,7 @@
 placeholder: record of currently failing intern tests (contributor setup; using personal github test repo for issues store)
 
-### Failing tests (non-auth only) - 10
+### Failing tests (non-auth only, count 10)
+(06-19-17)
 
 × firefox on any platform - Issues - NSFW images are blurred
 CancelError: Timeout reached on firefox on any platform - Issues - NSFW images are blurred
