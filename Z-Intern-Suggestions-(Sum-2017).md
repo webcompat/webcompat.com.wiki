@@ -29,7 +29,7 @@ https://wiki.mozilla.org/Web_Testing/Automation/CodeReviewProcess#Squashing_comm
 
 (from Mozilla WebQA)
 
-###Questions not answered in current docs
+### Questions not answered in current docs
 
 * in which case would a contributor want to run their own nginx server?
 * some architecture diagram to understand data flow through the system
