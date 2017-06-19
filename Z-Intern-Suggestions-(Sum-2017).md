@@ -29,6 +29,11 @@ https://wiki.mozilla.org/Web_Testing/Automation/CodeReviewProcess#Squashing_comm
 
 (from Mozilla WebQA)
 
+###Questions not answered in current docs
+
+* in which case would a contributor want to run their own nginx server?
+* some architecture diagram to understand data flow through the system
+  * some explanation of how/where the data gets stored (before I got confused and created an issue on prod for testing so this understanding would clarify why someone should not do that)
 
 ### Tech
 
