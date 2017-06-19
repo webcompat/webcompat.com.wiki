@@ -32,4 +32,4 @@ https://wiki.mozilla.org/Web_Testing/Automation/CodeReviewProcess#Squashing_comm
 
 ### Tech
 
-* try to clean up some redundant code related to required field validation error messages (strings appear to be defined in form.py and bugform.js but at least a couple cases suggest only the js string/display logic is used?)
+* probably should go through a js code refactor before the process of moving from backbone to a new js framework happens
