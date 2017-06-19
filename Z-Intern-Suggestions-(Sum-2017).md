@@ -29,6 +29,13 @@ https://wiki.mozilla.org/Web_Testing/Automation/CodeReviewProcess#Squashing_comm
 
 (from Mozilla WebQA)
 
+**Running local tests for contributors**
+
+Might want to suggest that the fastest way to run the majority of tests (non auth) is by:
+`node_modules/.bin/intern-runner config=tests/intern functionalSuites=tests/functional-nonauth`
+
+Recommend not to run cpu or memory intensive processes simultaneously with functional tests (ex streaming audio or video is probably going to result in more test failures than normal)
+
 ### Questions not answered in current docs
 
 * in which case would a contributor want to run their own nginx server?
