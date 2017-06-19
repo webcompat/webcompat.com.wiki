@@ -23,7 +23,7 @@ git checkout -b master upstream/master
 (note from miketaylr)
 
 **How to squash commits**
-(before making a PR)
+(before making a PR; modifies pr-coding-guidelines.md)
 
 https://wiki.mozilla.org/Web_Testing/Automation/CodeReviewProcess#Squashing_commits_before_merging_a_feature_branch
 
