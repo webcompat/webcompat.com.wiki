@@ -29,6 +29,11 @@ https://wiki.mozilla.org/Web_Testing/Automation/CodeReviewProcess#Squashing_comm
 
 (from Mozilla WebQA)
 
+**How to rebase branch**
+(before making a PR for contributors; modifies pr-coding-guidelines.md)
+
+*it would be very nice to have a complete pr prerequisite checklist of todos documented for contributors*
+
 **Running local tests for contributors**
 
 Might want to suggest that the fastest way to run the majority of tests (non auth) is by:
