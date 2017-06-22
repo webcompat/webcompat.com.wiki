@@ -41,6 +41,10 @@ Might want to suggest that the fastest way to run the majority of tests (non aut
 
 Recommend not to run cpu or memory intensive processes simultaneously with functional tests (ex streaming audio or video is probably going to result in more test failures than normal)
 
+**Misc Tips**
+
+[How to iterate over multiple elements using leadfoot(intern) selectors](https://stackoverflow.com/questions/27609327/intern-functional-test-iterating-on-set-of-items)
+
 ### Questions not answered in current docs
 
 * in which case would a contributor want to run their own nginx server?
