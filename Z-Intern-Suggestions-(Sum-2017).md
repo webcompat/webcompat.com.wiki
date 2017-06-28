@@ -54,4 +54,4 @@ Recommend not to run cpu or memory intensive processes simultaneously with funct
 
 ### Tech
 
-* probably should go through a js code refactor before the process of moving from backbone to a new js framework happens
+* probably should go through a js code refactor before the process of moving from backbone to a new js framework happens (ie remove obsolete functions, variables; simplify if possible)
