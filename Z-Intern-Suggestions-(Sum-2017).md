@@ -47,6 +47,7 @@ Recommend not to run cpu or memory intensive processes simultaneously with funct
 
 ### Questions not answered in current docs
 
+* (new) some README/docs topics are relevant for new contributors but there are a few topics that are specific to new webcompat repo members; some instructions should be different depending on repo permissions
 * in which case would a contributor want to run their own nginx server?
 * some architecture diagram to understand data flow through the system
   * some explanation of how/where the data gets stored (before I got confused and created an issue on prod for testing so this understanding would clarify why someone should not do that)
