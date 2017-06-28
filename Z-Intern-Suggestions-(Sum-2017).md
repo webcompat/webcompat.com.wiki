@@ -43,7 +43,7 @@ Recommend not to run cpu or memory intensive processes simultaneously with funct
 
 **Misc Tips**
 
-[How to iterate over multiple elements using leadfoot(intern) selectors](https://stackoverflow.com/questions/27609327/intern-functional-test-iterating-on-set-of-items)
+* [How to iterate over multiple elements using leadfoot(intern) selectors](https://stackoverflow.com/questions/27609327/intern-functional-test-iterating-on-set-of-items)
 
 * (new) To verify that intern/leadfoot selectors are accurate, it can be helpful to write a purposefully failing test
 . Then the assertion can compare the value (for ex, getVisibleText()) for the target selector against something intended to fail, like ''. This way, the report from the test will print out the text value from the selector and help debug the selector.
