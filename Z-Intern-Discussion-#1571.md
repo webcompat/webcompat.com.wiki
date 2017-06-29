@@ -10,3 +10,7 @@ high level: 2 approaches were explored
   * but this approach does allow the requested change: now a user can drag and drop a 2nd image over a filled file input field
     * the input field will be updated
     * the text url in the text area field gets updated for the 2nd dragged image
+
+my favored solution would be the first because
+  * it keeps the file input states a bit cleaner and binary (less confusing user experience)
+  * it still addresses the pain point of having the return to a webcompat.com site (after redirecting to 2nd file uri in the browser)
