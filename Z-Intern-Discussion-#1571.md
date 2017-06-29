@@ -1,0 +1,1 @@
+placeholder: debate about pros/cons of 2 approaches of handling #1571 (request to add ability to support multiple image drag and drop - dnd - events)
