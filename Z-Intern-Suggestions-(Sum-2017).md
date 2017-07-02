@@ -40,7 +40,7 @@ https://wiki.mozilla.org/Web_Testing/Automation/CodeReviewProcess#Squashing_comm
 (before making a PR for contributors; modifies pr-coding-guidelines.md)
 
 *it would be very nice to have a complete pr prerequisite checklist of todos documented for contributors*
-* I've contributed to a different project where they automated some github process when you make a pr in github for their repo, the resulting github screenshot (very first comment box for pr) is prepopulated with a checklist of prerequisites for a successful pr (ie linting, squash commits, rebase, etc); this sort of thing might be useful to copy...
+* (new 070217) I've contributed to a different project where they automated some github process when you make a pr for their repo, the resulting github screenshot (very first comment box for pr) is prepopulated with a checklist of prerequisites for a successful pr (ie linting, squash commits, rebase, correct pr title format, etc); this sort of thing might be useful to copy...
 
 **Running local tests for contributors**
 
