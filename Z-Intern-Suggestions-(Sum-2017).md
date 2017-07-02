@@ -2,9 +2,10 @@ placeholder: for change suggestions during outreachy internship
 
 ### New Ideas (updated 070217)
 
-*Onboarding*: maybe it would be nice to have monthly (or needs based timing) video hangouts for Q&A for new contributors. this would allow for 2 things:
+**Onboarding**: maybe it would be nice to have quarterly (or needs based timing) video hangouts (30min) for Q&A for new contributors. this would allow for 2 things:
   * information exchange (staff could also understand what is not clear from the website)
   * a little better sense of human engagement (I feel this can go a long way towards helping people feel belonging to a project)
+  * background rationale: as a newcomer, the irc format is very intimidating for understanding who does what and who to ask what...
 
 ### Docs (placeholder)
 
