@@ -31,9 +31,10 @@ placeholder for accomplishments, meetings notes
 
 ### Miscellaneous (not directly related to webcompat but potentially interesting)
 
-* overheard brief chat re flexbox
-  * one really nice article (quick): http://webdesignerwall.com/tutorials/master-css-flexbox-5-simple-steps
-  * recent blog post comparing flexbox and css grid (@zoepage requested this topic; it's a high level summary): https://carrotech.wordpress.com/2017/06/19/flexbox-vs-css-grid/
-
 * git shortcuts: https://jonsuh.com/blog/git-command-line-shortcuts/
+
+X-ing out some links b/c in retrospect, I believe for webcompat diagnosis/troubleshooting, the depth of understanding of flexbox needs to be a bit deeper than these links provide
+~~* overheard brief chat re flexbox~~
+  ~~* one really nice article (quick): http://webdesignerwall.com/tutorials/master-css-flexbox-5-simple-steps~~
+  ~~* recent blog post comparing flexbox and css grid (@zoepage requested this topic; it's a high level summary): https://carrotech.wordpress.com/2017/06/19/flexbox-vs-css-grid/~~
 
