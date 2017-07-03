@@ -18,8 +18,12 @@ placeholder for accomplishments, meetings notes
 * #1565 got postponed (waiting on results from convo with Anthony ? re #1551)
   * but one potential solution was explored
 * #1297, looked at but waiting on feedback whether this bug could be closed? https://github.com/webcompat/webcompat.com/issues/1297#issuecomment-311523107
-* #1571 (got through manual regression tests but think must follow up on an issue with multiple text urls not getting cleared from text area field => verify code fix is in cur branch)
+
+* #1571 
   * also there is a dependency on #1306
+  * intend to create a video demo; also document a little pros and cons of approaches of fixing the issue (still not thrilled by the majority voted solution)
+~~(got through manual regression tests but think must follow up on an issue with multiple text urls not getting cleared from text area field => verify code fix is in cur branch)~~
+
 * a couple follow ups to #1547 
   ~~* #1574 (mostly coded up but need to update changes post #1547)~~
   * (@miketaylr saw an issue with description placeholder on mobile view; 
