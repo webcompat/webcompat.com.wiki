@@ -10,6 +10,8 @@ placeholder for accomplishments, meetings notes
 
 * #1547 got merged
 * #613 got closed
+* #1574 pushed
+* #1609 pushed
 
 ### Still working on
 
@@ -19,7 +21,7 @@ placeholder for accomplishments, meetings notes
 * #1571 (got through manual regression tests but think must follow up on an issue with multiple text urls not getting cleared from text area field => verify code fix is in cur branch)
   * also there is a dependency on #1306
 * a couple follow ups to #1547 
-  * #1574 (mostly coded up but need to update changes post #1547)
+  ~~* #1574 (mostly coded up but need to update changes post #1547)~~
   * (@miketaylr saw an issue with description placeholder on mobile view; 
   * weird field alignment on small tablet view)
 
