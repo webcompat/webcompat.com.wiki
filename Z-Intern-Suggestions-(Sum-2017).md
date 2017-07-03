@@ -6,6 +6,7 @@ placeholder: for change suggestions during outreachy internship
   * information exchange (staff could also understand what is not clear from the website)
   * a little better sense of human engagement (I feel this can go a long way towards helping people feel belonging to a project)
   * background rationale: as a newcomer, the irc format is very intimidating for understanding who does what and who to ask what...
+  * maybe consider to do bi yearly video hangouts for Q&A for other people at Mozilla. during the reception, I chatted with someone in another group and they were sincerely curious about what Webcompat did and were not very aware of the project/group. it appears easy with the company size to get silo'd.
 
 ### Docs (placeholder)
 
