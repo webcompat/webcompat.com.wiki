@@ -6,6 +6,7 @@
 * while doing research for #1565, noted there is a lot of redundant JS code for views like index.html (/), /issues, and /activity views. this seems to be a result of rendering the issues list (with varying filters) from at least 3 views.
   * although this is under @zoepage's area, I would suggest for next gen application, there should only be one view for the issues list and a thorough set of filters available (triage, existing labels, my activity - created by user)
   * this should help keep the code more dry and easier to maintain
+  * additionally I do not feel there is that much benefit to the user to have the issues list from 3 different views; it provides clarity to have them linked in one place
 
 #### Misc Tip
 * this is a nice view to skim activity across the group: https://github.com/orgs/webcompat/dashboard
