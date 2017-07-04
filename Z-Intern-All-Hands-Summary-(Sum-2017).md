@@ -12,6 +12,7 @@ placeholder for accomplishments, meetings notes
 * #613 got closed
 * #1574 pushed
 * #1609 pushed
+* #1571 pushed
 
 ### Still working on
 
