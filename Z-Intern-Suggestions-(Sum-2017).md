@@ -1,6 +1,11 @@
-placeholder: for change suggestions during outreachy internship
+(now restructuring this page in backwards chronological order; most recent topics at top)
 
-### New Ideas (updated 070217)
+### 070417
+* while doing research for #1565, noted there is a lot of redundant JS code for views like index.html (/), /issues, and /activity views. this seems to be a result of rendering the issues list (with varying filters) from at least 3 views.
+  * although this is under @zoepage's area, I would suggest for next gen application, there should only be one view for the issues list and a thorough set of filters available (triage, existing labels, my activity - created by user)
+  * this should help keep the code more dry and easier to maintain
+
+### (updated 070217) New Ideas
 
 **Onboarding**: maybe it would be nice to have quarterly (or needs based timing) video hangouts (30min) for Q&A for new contributors. this would allow for 2 things:
   * information exchange (staff could also understand what is not clear from the website)
