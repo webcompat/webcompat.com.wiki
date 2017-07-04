@@ -13,6 +13,9 @@ placeholder for accomplishments, meetings notes
 * #1574 pushed
 * #1609 pushed
 * #1571 pushed
+* #1565 (partial fix) pushed
+
+(most goals for the week were completed, although a little late)
 
 ### Still working on
 
