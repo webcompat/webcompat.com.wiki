@@ -1,9 +1,14 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
 ### 070417
+
+#### Refactor/Usability
 * while doing research for #1565, noted there is a lot of redundant JS code for views like index.html (/), /issues, and /activity views. this seems to be a result of rendering the issues list (with varying filters) from at least 3 views.
   * although this is under @zoepage's area, I would suggest for next gen application, there should only be one view for the issues list and a thorough set of filters available (triage, existing labels, my activity - created by user)
   * this should help keep the code more dry and easier to maintain
+
+#### Misc Tip
+* this is a nice view to skim activity across the group: https://github.com/orgs/webcompat/dashboard
 
 ### (updated 070217) New Ideas
 
