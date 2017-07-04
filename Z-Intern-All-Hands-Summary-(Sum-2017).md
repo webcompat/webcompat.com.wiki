@@ -12,7 +12,7 @@ placeholder for accomplishments, meetings notes
 * #613 got closed
 * #1574 pushed
 * #1609 pushed
-* #1571 pushed
+* #1571 pushed (may need to be held)
 * #1565 (partial fix) pushed
 
 (most goals for the week were completed, although a little late)
