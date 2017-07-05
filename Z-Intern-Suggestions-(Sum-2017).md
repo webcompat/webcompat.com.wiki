@@ -1,5 +1,17 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 070517
+
+#### Webcompat value
+(quick placeholder to capture my thoughts but need to flesh out the idea in the future; perhaps the idea is off b/c of my short perspective as an outsider)
+* through catching snippets of history of the group, I gather that one of the intents of webcompat.com service is public service
+* part of me feels like the receiving companies (Webcompat bug fix recipients) should somehow pay back the webcompat group or in the least offer to buy a cup of very nice coffee in return; however I feel perhaps it is not in the spirit of the project to get recompense for the work
+* one challenge might be for the Webcompat group to promote its value back to the larger Mozilla org. if it is not done currently perhaps it is possible to get some metrics as to the use of firefox for sites who have received Webcompat fixes (before and after? not 100% sure what is appropriate to measure)
+
+#### Language
+* while reviewing the code ran across a little bit of cursing in a code comment. I strongly feel it would be better not to have cursing in the code because it creates a slight tone of hostility but more importantly, it shows an attitude of not caring
+  * action item: review the contributing doc to see if there is a mention about language
+
 ### 070417
 
 #### Labels
