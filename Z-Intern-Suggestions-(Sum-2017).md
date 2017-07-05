@@ -2,6 +2,10 @@
 
 ### 070517
 
+#### Bug form field validation flow
+* notes for revised required fields validation flow: https://github.com/webcompat/webcompat.com/pull/1633#issuecomment-312531153
+* this is probably something to be considered for next gen app (when moving to another js framework)
+
 #### Webcompat value
 (quick placeholder to capture my thoughts but need to flesh out the idea in the future; perhaps the idea is off b/c of my short perspective as an outsider)
 * through catching snippets of history of the group, I gather that one of the intents of webcompat.com service is public service
