@@ -11,6 +11,7 @@
 #### Language
 * while reviewing the code ran across a little bit of cursing in a code comment. I strongly feel it would be better not to have cursing in the code because it creates a slight tone of hostility but more importantly, it shows an attitude of not caring
   * action item: review the contributing doc to see if there is a mention about language
+  * action item: update the source code file (this can be part of a larger refactoring review)
 
 ### 070417
 
