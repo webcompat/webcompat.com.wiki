@@ -1,5 +1,21 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 070717
+
+#### webcompat.com Dev env setup doc
+> We use Grunt as a task runner to perform certain tasks (minify + concat JS assets, for example). You need to have Node.js installed to be able to run Grunt. Once that's done, npm can be used to install Grunt and other build dependencies.
+
+? maybe give the command, like `npm install -g grunt`
+(in case it may not be obvious; or if local install is better, update package.json?)
+
+#### firefox contributor dev env setup notes
+* notes based on https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Mac_OS_X_Prerequisites
+* had to tweak the steps before able to run `python bootstrap.py`
+* install openssl using homebrew
+* install python (2.7.*) using homebrew
+  * here since python was originally installed first, I had to overwrite the existing installation (force overwriting the link)
+* turned out that bootstrap.py could be run with python 2.7.13
+
 ### 070517
 
 #### Bug form field validation flow
