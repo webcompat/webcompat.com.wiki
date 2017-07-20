@@ -1,5 +1,9 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 071917
+
+* when testing webcompat.com in local build, if unable to save new issues it is probably an issue with /config/secrets.py file > ISSUES_REPO_URI values (see 2 places)
+
 ### 070717
 
 #### webcompat.com Dev env setup doc
