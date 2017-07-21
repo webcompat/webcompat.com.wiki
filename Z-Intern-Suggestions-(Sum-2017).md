@@ -1,5 +1,11 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 072117
+
+* in process of setting up new (mozilla) laptop for webcompat.com contributions
+  * for running tests, java is required; safari browser will default a link to the java jre version but I found this problematic to configure for testing (couldn't tell how to point to appropriate /bin folder); I think even the contributor docs is defaulting to the jre installation
+  * worked around by installing java sdk version instead (it now appears to be set up by default with links so you do not even need to update PATH env var); also in my previous dev env, I had java sdk installed and it seems easier to work with for running tests
+
 ### 071917
 
 * when testing webcompat.com in local build, if unable to save new issues it is probably an issue with /config/secrets.py file > ISSUES_REPO_URI values (see 2 places)
