@@ -15,7 +15,7 @@ purpose: this is a follow up note to webcompat.com issue #1571 because the curre
     * "look at showUploadPreview() 
     1 instead of preventDefault() for drag/drop, try to capture the file uri for the 2nd drag/drop event"
 "test a (first choice route results)
-    * 1 if do 2 prevent defaults, I can get the file uri but this prevents a 2nd drag drop response
+    * 1 if do 2 prevent defaults, I can get the file uri but this prevents a 2nd drag drop response; 
 2 if I do any fewer prevent defaults, I cannot get the file uri at all (and the 2nd drag drop updates the browser url to the file url)"
   * at the time of this writing, this concept was only tested on FF
 
