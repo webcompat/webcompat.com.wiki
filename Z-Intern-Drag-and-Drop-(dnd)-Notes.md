@@ -1,0 +1,27 @@
+purpose: this is a follow up note to webcompat.com issue #1571 because the current solution implementation is not really clean
+
+* ideally: it would have been preferred to use the HTML Drag and Drop API
+  * write listener/handler for 2nd image dnd event
+  * get 2nd file info from the latest dnd event
+  * update the file input field via JS for 2nd file info
+
+* through testing, it was possible to detect:
+  * when the 2nd image dnd event occurred
+  * also if the file input field is currently filled at the time of the 2nd dnd event
+
+* through testing, it is currently *NOT* possible to detect:
+  * 2nd image file data from the dnd event (see first 2 links in Resources section as the cause); it appears only Chrome is currently supporting the DataTransfer API's items property (which gives access to the dragged files data)
+  * at the time of this writing, this concept was only tested on FF
+
+### Stubbed out Code
+* placeholder (point to a closed PR which will store code template for the drag/drop event handlers)
+
+### Resources:
+* https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop
+(note especially Process the Drop section)
+* http://caniuse.com/#feat=dragndrop
+(note "dataTransfer.items only supported by Chrome")
+* https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer
+(appears sections of this api are still experimental for FF)
+* https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API
+(overview)
