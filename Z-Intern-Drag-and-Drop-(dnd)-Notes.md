@@ -11,6 +11,12 @@ purpose: this is a follow up note to webcompat.com issue #1571 because the curre
 
 * through testing, it is currently *NOT* possible to detect:
   * 2nd image file data from the dnd event (see first 2 links in Resources section as the cause); it appears only Chrome is currently supporting the DataTransfer API's items property (which gives access to the dragged files data)
+    * (update 072117) these are my notes from the time of testing, which are not totally clear to me (but I'll look again at what this means early next week)
+    * "look at showUploadPreview() 
+    1 instead of preventDefault() for drag/drop, try to capture the file uri for the 2nd drag/drop event"
+"test a (first choice route results)
+    * 1 if do 2 prevent defaults, I can get the file uri but this prevents a 2nd drag drop response
+2 if I do any fewer prevent defaults, I cannot get the file uri at all (and the 2nd drag drop updates the browser url to the file url)"
   * at the time of this writing, this concept was only tested on FF
 
 ### Stubbed out Code
