@@ -14,7 +14,8 @@ purpose: this is a follow up note to webcompat.com issue #1571 because the curre
   * at the time of this writing, this concept was only tested on FF
 
 ### Stubbed out Code
-* placeholder (point to a closed PR which will store code template for the drag/drop event handlers)
+* see https://github.com/webcompat/webcompat.com/pull/1670
+* this branch does not include the non working DataTransfer API code to get items/file data but it provides a skeleton for dragover and drop event(s) handling; currently combined to prevent a 2nd drag/drop from filling the entire browser win
 
 ### Suggestions for Further Exploration
 * MikeT has made mention of the FileReader API for dragged file detection; it is conceivable to maybe combine the drag/drop handlers with FileReader API for a better solution to #1571; I did not explore the use of the FileReader API during testing
