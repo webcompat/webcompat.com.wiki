@@ -11,6 +11,9 @@ target applications to review: Preview (mac os), Photoshop, Inkscape, Gimp, Pain
 2 Inkscape screens and notes:
   https://docs.google.com/document/d/13Yz2Q_04qR7b2BxY8YtETCbJ5vyAC9GUky6s141qXFc/edit?usp=sharing
 
+3 Photoshop screens and notes:
+  https://docs.google.com/document/d/1hdimEW96zS1mQTnRgj3ov_ZGvoxvKnS-KcnGYigIFH8/edit?usp=sharing
+
 ### Notes about existing image editors (browser extensions)
 
 thinking: look at extensions for ff, ie, chrome: if all 3 support image editor extensions then maybe the image editor is not really necessary
