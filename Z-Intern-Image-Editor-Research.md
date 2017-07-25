@@ -2,6 +2,11 @@ placeholder for UX research for webcompat.com image editor feature
 
 ### Notes about existing image editors (desktop apps)
 
+target applications to review: Preview (mac os), Photoshop, Inkscape, Gimp, Paint (win)
+  * if most bug reports are coming from Win, maybe Paint should get extra focus
+
+
+
 ### Notes about existing image editors (browser extensions)
 
 thinking: look at extensions for ff, ie, chrome: if all 3 support image editor extensions then maybe the image editor is not really necessary
