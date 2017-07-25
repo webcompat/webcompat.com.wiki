@@ -20,7 +20,9 @@ sort of rough thoughts on high level restructure of docs on testing (webcompat.c
   * push to your forked repo
   * make a pr
 
-writing tests (no changes offhand)
+**tips for running tests quickly**
+  * sometimes a contributor might need to rerun an individual test multiple times (while debugging a new test or fixing an existing test that new code broke). for these scenarios it is painful to have to run full test suites (particularly with the additional browser test, although it is a really cool test feature addition <3).
+  * in the future, it would be nice to have better documentation for the general features being tested in each test file (for clarity where to add new tests)
 
 ### 072117
 
