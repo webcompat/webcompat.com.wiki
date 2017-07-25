@@ -7,7 +7,7 @@ sort of rough thoughts on high level restructure of docs on testing (webcompat.c
 **prerequisites**
   * java (jdk vers); think docs needs a link update for mac os
 
-**running tests** (typical developer workflow)
+**running tests** (typical developer workflow - maybe more approp somewhere else)
   * make code change
   * do some manual tests (if creating/saving issues manually run server: python run.py)
   * commit changes
