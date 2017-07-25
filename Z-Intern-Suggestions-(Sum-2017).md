@@ -1,5 +1,27 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 072417
+
+sort of rough thoughts on high level restructure of docs on testing (webcompat.com)
+
+**prerequisites**
+  * java (jdk vers); think docs needs a link update for mac os
+
+**running tests** (typical developer workflow)
+  * make code change
+  * do some manual tests (if creating/saving issues manually run server: python run.py)
+  * commit changes
+  * run all functional tests (run server: python run.py -t)
+    * somewhere note if you're seeing about 10 failing tests with issues and issue lists, probably you are not running the server with -t param
+  * node_modules/.bin/intern-runner config=tests/intern functionalSuites=tests/functional-all user='[github_user]' pw='[github_password]'
+  * run pep8 (for python)
+  * run npm run lint (for js)
+  * if all tests passing, rebase commits
+  * push to your forked repo
+  * make a pr
+
+writing tests (no changes offhand)
+
 ### 072117
 
 * in process of setting up new (mozilla) laptop for webcompat.com contributions
