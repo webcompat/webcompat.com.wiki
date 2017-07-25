@@ -5,7 +5,11 @@ placeholder for UX research for webcompat.com image editor feature
 target applications to review: Preview (mac os), Photoshop, Inkscape, Gimp, Paint (win)
   * if most bug reports are coming from Win, maybe Paint should get extra focus
 
+1 Preview and Kami (pdf editor) screens and notes:
+  https://docs.google.com/document/d/1bQwmFTjLTbaclN3NLRI_yNreZ3aG8RVK9-pTfP6WrMo/edit?usp=sharing
 
+2 Inkscape screens and notes:
+  https://docs.google.com/document/d/13Yz2Q_04qR7b2BxY8YtETCbJ5vyAC9GUky6s141qXFc/edit?usp=sharing
 
 ### Notes about existing image editors (browser extensions)
 
