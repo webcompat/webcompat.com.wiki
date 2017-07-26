@@ -3,6 +3,8 @@ placeholder for UX research for webcompat.com image editor feature
 
 ### Canvas resources (072617)
 
+* https://stackoverflow.com/questions/6042202/how-to-distinguish-mouse-click-and-drag
+  * detecting mouse click and drag
 * https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial
   * https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
 * http://html5doctor.com/an-introduction-to-the-canvas-2d-api/
