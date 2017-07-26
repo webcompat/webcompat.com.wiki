@@ -12,7 +12,9 @@ purpose: asking questions about the scope and expectations for webcompat.com Ima
 
 * do you need to keep a copy of the original image? (with edits as an overlay) or is the expectation to save annotations as changes to the original image (saving only one file)
 
-* how frequently should the image get saved (ie before the file upload)? where should it get saved (before the file upload happens on form submit)? in browser storage?
+* how frequently should the image get saved (ie before the file upload)?
+  * if it should get saved before file upload 
+    * where should it get saved (before the file upload happens on form submit)? in browser storage?
 
 * do you need to support things like undo/redo (how many steps)
 
