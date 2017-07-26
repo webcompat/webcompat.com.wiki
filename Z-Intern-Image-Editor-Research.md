@@ -3,10 +3,12 @@ placeholder for UX research for webcompat.com image editor feature
 
 ### Canvas resources (072617)
 
-* https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
+* https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial
+  * https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
 * http://html5doctor.com/an-introduction-to-the-canvas-2d-api/
 * https://ihatetomatoes.net/guide-to-html5-canvas-javascript-libraries/
 * http://www.html5canvastutorials.com/
+* https://joshondesign.com/p/books/canvasdeepdive/chapter01.html#simple_drawing
 
 ### Rough PRD (072617)
 
