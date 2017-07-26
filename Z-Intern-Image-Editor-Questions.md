@@ -18,6 +18,8 @@ purpose: asking questions about the scope and expectations for webcompat.com Ima
 
 * do you need to support things like undo/redo (how many steps)
 
+* do you want the image to be editable in a separate tab/window/popup (the default image size looks a bit small)
+
 * is there any flexibility in requirements to extend features to include choosing colors (other than yellow/black)? (maybe a color picker something similar to choosing label colors in github)
   * arguments for
     * yellow might not always provide enough contrast against the website background/section
@@ -25,7 +27,5 @@ purpose: asking questions about the scope and expectations for webcompat.com Ima
     * potentially makes people happy (if reporters are generally super techy maybe this feature is more neutral)
   * arguments against
     * potentially adds another couple steps to the user flow
-
-* do you want the image to be editable in a separate tab/window/popup (the default image size looks a bit small)
 
 * is it expected to extend the features of the editor in the future or do you expect it would only ever have the 2-3 current features
