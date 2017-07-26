@@ -1,4 +1,17 @@
 placeholder for UX research for webcompat.com image editor feature
+(items in reverse chronological order)
+
+### Canvas resources (072617)
+
+* https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
+* http://html5doctor.com/an-introduction-to-the-canvas-2d-api/
+* https://ihatetomatoes.net/guide-to-html5-canvas-javascript-libraries/
+* http://www.html5canvastutorials.com/
+
+### Rough PRD (072617)
+
+* will change based on requirements and tech limits questions (TBD) but attempts high level capture of features and user flow
+https://docs.google.com/document/d/11KZICiXwfU8znYtkDzK3y7MFYyEznWKKQXzknLwrb1k/edit?usp=sharing
 
 ### Notes about existing image editors (desktop apps)
 
