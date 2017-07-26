@@ -2,8 +2,10 @@ purpose: asking questions about the scope and expectations for webcompat.com Ima
 
 ---
 
+### questions 072617 am
+
 * at what point in the flow do you expect image editing to happen?
-  * only before the issue is created?
+  * only before the initial issue is saved?
   * also after the issue has been created? (after issue has been saved, user can upload additional images, do these need an editor feature?)
 
 * is canvas the only/best option? is it possible to use svg for this? would there be any benefits?
