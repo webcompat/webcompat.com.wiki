@@ -2,7 +2,7 @@
 
 ### 072617
 
-# 1297 is pending a response
+* issue 1297 is pending a response
 
 ### 072417
 
