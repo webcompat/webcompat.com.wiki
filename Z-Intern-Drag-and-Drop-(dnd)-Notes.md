@@ -1,3 +1,5 @@
+- [ ] need to retest previous logic to get the file data. from notes appears it was possible but there was some conflict to use it
+
 purpose: this is a follow up note to webcompat.com issue #1571 because the current solution implementation is not really clean
 
 * ideally: it would have been preferred to use the HTML Drag and Drop API
