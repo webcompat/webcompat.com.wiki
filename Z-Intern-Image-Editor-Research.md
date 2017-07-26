@@ -70,11 +70,3 @@ thinking: look at extensions for ff, ie, chrome: if all 3 support image editor e
   * giving error in cur ff (but this seems the most popular photo editor for addons)
 
 *(low priority) do mobile browsers support image editor extensions*
-
-### Thoughts for Future Consideration
-
-*these are out of scope for the webcompat.com app but might be considered in the context of other Mozilla ET tech (ideas inspired by divergent thinking, Tina Seelig, intern talk by ET fellow)*
-
-*what would the interactions be like to enable voice-driven drawing? ie what if the user has accessibility challenges (I don't know the pc term?) and would like to make a drawing using only voice interactions (related tech: voice recognition in the browser)*
-
-*what would the ux be like to enable real-time drawing in a vr environment? (related tech: vr; possibly a-frame)*
