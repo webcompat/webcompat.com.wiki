@@ -1,5 +1,9 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 072617
+
+# 1297 is pending a response
+
 ### 072417
 
 sort of rough thoughts on high level restructure of docs on testing (webcompat.com)
