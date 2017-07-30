@@ -1,5 +1,14 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 073017
+
+* when adding functional tests, want to avoid any test that saves an issue to github (otherwise might get complaint of spam from github)
+
+* mozilla coding style guide
+  * https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Coding_Style
+
+
+
 ### 072617
 
 * issue 1297 is pending a response
