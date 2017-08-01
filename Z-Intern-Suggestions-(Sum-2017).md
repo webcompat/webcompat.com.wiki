@@ -3,6 +3,7 @@
 ### 073117
 
 * git shortcuts that can be added to unix scripts
+  * (intro) https://jonsuh.com/blog/bash-command-line-shortcuts/
   * https://jonsuh.com/blog/git-command-line-shortcuts/
 
 ### 073017
