@@ -1,5 +1,10 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 073117
+
+* git shortcuts that can be added to unix scripts
+  * https://jonsuh.com/blog/git-command-line-shortcuts/
+
 ### 073017
 
 * when adding functional tests, want to avoid any test that saves an issue to github (otherwise might get complaint of spam from github)
