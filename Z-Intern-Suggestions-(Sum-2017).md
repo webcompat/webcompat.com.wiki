@@ -1,5 +1,9 @@
 (now restructuring this page in backwards chronological order; most recent topics at top)
 
+### 080117
+
+* consider the use of a coding styleguide (either mozilla's or one for webcompat.com). this would save time in the review process.
+
 ### 073117
 
 * git shortcuts that can be added to unix scripts
