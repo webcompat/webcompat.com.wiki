@@ -7,15 +7,17 @@ https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructi
 First sticking point:
 running this command
 
->python bootstrap.py
+`python bootstrap.py`
 
 gave a few errors
 1 one initial issue was a complaint about python folder rights; I think this was because the default python installation had been done as root and the script was trying to install files into a subfolder; I ended up doing chmod on the particular folder (recursively)
 
 2 there was an error about openssl; this had to be troubleshot by reinstalling openssl (I used homebrew) and reinstalling python after
 
->brew install openssl
->brew install python
+```
+brew install openssl
+brew install python
+```
 (during the python installation it was required to OK force overwriting the old python link; I believe this allowed the previous python installation to be overwritten)
 
 ---
@@ -43,18 +45,18 @@ Sample mercurial workflow
 1 get latest source?
 2 make my code changes
 3 build
->./mach build
+`./mach build`
 
 4 run latest build
->./mach run
+`./mach run`
 
 5 run manual tests
 6 run mochi tests
 // this command will vary by which part of the code you are working on
->./mach mochitest -f browser <path_to_test>
+`./mach mochitest -f browser <path_to_test>`
 
 7 merge commits
->hg histedit
+`hg histedit`
 (tip: use fold like s in git)
 
 For more info: https://www.mercurial-scm.org/wiki/HisteditExtension
@@ -66,10 +68,10 @@ Update final commit message: Ex (<reviewer_handle> will vary and details will va
 8 make patch file
   get the changeset
   
->hg log browser/extensions/webcompat-reporter/content/WebCompatReporter.jsm
+`hg log browser/extensions/webcompat-reporter/content/WebCompatReporter.jsm`
 
 9 create patch
->hg export . -r <changeset> > <file_name>.patch
+`hg export . -r <changeset> > <file_name>.patch`
   
 10 either make a request for feedback or at the end of feedback change requests
   make a request for review
