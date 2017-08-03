@@ -48,20 +48,26 @@ Sample mercurial workflow
 
 2 make my code changes
 
-3 build
+3 make build
+
 `./mach build`
 
 4 run latest build
+
 `./mach run`
 
 5 run manual tests
 
 6 run mochi tests
+
 // this command will vary by which part of the code you are working on
+
 `./mach mochitest -f browser <path_to_test>`
 
 7 merge commits
+
 `hg histedit`
+
 (tip: use fold like s in git)
 
 For more info: https://www.mercurial-scm.org/wiki/HisteditExtension
@@ -71,11 +77,13 @@ Update final commit message: Ex (<reviewer_handle> will vary and details will va
 "Bug 1381545. Sends stylo prefs with Report Site Issue button click. r?:<reviewer_handle>"
 
 8 make patch file
-  get the changeset
+  
+get the changeset
   
 `hg log browser/extensions/webcompat-reporter/content/WebCompatReporter.jsm`
 
 9 create patch
+
 `hg export . -r <changeset> > <file_name>.patch`
   
 10 either make a request for feedback or at the end of feedback change requests
