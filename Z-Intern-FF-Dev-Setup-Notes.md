@@ -45,7 +45,9 @@ https://www.mercurial-scm.org/wiki/TutorialFirstChange
 Sample mercurial workflow
 
 1 get latest source?
+
 2 make my code changes
+
 3 build
 `./mach build`
 
@@ -53,6 +55,7 @@ Sample mercurial workflow
 `./mach run`
 
 5 run manual tests
+
 6 run mochi tests
 // this command will vary by which part of the code you are working on
 `./mach mochitest -f browser <path_to_test>`
@@ -79,6 +82,7 @@ Update final commit message: Ex (<reviewer_handle> will vary and details will va
   make a request for review
 
 In UI, select feedback > ?
+
 In UI, enter the person's name to search (or bugzilla handle)
 
 (tips)
