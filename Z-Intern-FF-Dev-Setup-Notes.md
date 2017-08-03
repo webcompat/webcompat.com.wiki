@@ -5,11 +5,9 @@ https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructi
 ---
 
 First sticking point:
-running this command
+running the following command gave a few errors
 
 `python bootstrap.py`
-
-gave a few errors
 
 1 one initial issue was a complaint about python folder rights; I think this was because the default python installation had been done as root and the script was trying to install files into a subfolder; I ended up doing chmod on the particular folder (recursively)
 
