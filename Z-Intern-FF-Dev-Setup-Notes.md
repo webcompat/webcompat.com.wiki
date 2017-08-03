@@ -71,7 +71,10 @@ Sample mercurial workflow
 For more info: https://www.mercurial-scm.org/wiki/HisteditExtension
 Note: It is generally not required to include the changeset after "hg histedit"
   
-Update final commit message: Ex (<reviewer_handle> will vary and details will vary)
+Update final commit message: 
+
+Ex (<reviewer_handle> will vary and details will vary)
+
 "Bug 1381545. Sends stylo prefs with Report Site Issue button click. r?:<reviewer_handle>"
 
 8 make patch file
