@@ -42,7 +42,9 @@ https://www.mercurial-scm.org/wiki/TutorialFirstChange
 
 Sample mercurial workflow
 
-1 get latest source?
+1 get latest source. *Note: I didn't run this very frequently because the section of code I worked on was fairly modular*
+
+`hg pull -u`
 
 2 make my code changes
 
