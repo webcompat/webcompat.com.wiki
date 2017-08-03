@@ -10,7 +10,9 @@ running this command
 `python bootstrap.py`
 
 gave a few errors
+
 1 one initial issue was a complaint about python folder rights; I think this was because the default python installation had been done as root and the script was trying to install files into a subfolder; I ended up doing chmod on the particular folder (recursively)
+
 
 2 there was an error about openssl; this had to be troubleshot by reinstalling openssl (I used homebrew) and reinstalling python after
 
