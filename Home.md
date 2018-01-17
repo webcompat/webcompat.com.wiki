@@ -4,3 +4,4 @@ The Web site used to collect these issues is developed using the Flask framework
 
 
 * [Architecture of Webcompat.com](Architecture)
+* [Internal Dependencies of Webcompat.com](http://www.la-grange.net/2018/01/17/webcompat.pdf) (January 2018, 17 generated with snakefood)
