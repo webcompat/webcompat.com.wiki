@@ -22,6 +22,8 @@ Browser -> "webcompat API": HTTP XHR Request [by JS on client]
 @enduml
 ```
 
+See also https://github.com/webcompat/webcompat.com/issues/2525#issuecomment-403676858
+
 ## Webhook
 @@explain how we use webhooks@@
 
