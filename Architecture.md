@@ -22,14 +22,24 @@ Browser -> "webcompat API": HTTP XHR Request [by JS on client]
 @enduml
 ```
 
-See also https://github.com/webcompat/webcompat.com/issues/2525#issuecomment-403676858
+See also [API description](https://github.com/webcompat/webcompat.com/issues/2525#issuecomment-403676858)
 
 ## Webhook
-@@explain how we use webhooks@@
+
+Webcompat-bot is the main customer of the webhook system. Each time a new issue is created, webcompat-bot will assign labels and milestones to the issue, depending on a certain number of parameters. 
+
+* URI parameters assign labels
+* new issue created goes automatically to triage.
+* User Agent detection assign browser labels.
 
 ## Webcompat-bot
-@@explain the webcompat-bot role@@
 
+Webcompat-bot is here to help  with:
+
+* automatic labeling
+* handling anonymous bug reporting.
 
 ## Flask + JS
-@@explain the way the page is rendered@@
+
+The site currently delivers mostly empty HTML templates containing JavaScript.
+Once a page is delivered on a HTTP request `/issues/[number]`, a JavaScript fetch is executed to get both the issue description and the associated comments with it. These are sent with a JSON format. Then the page is rendered with this JSON information reformatted on the fly into HTML.
