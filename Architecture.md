@@ -22,7 +22,10 @@ Browser -> "webcompat API": HTTP XHR Request [by JS on client]
 @enduml
 ```
 
-See also [API description](https://github.com/webcompat/webcompat.com/issues/2525#issuecomment-403676858)
+## API description
+
+* Old way: [API with parameters URL](https://github.com/webcompat/webcompat.com/issues/2525#issuecomment-403676858)
+* New way: @@todo@@
 
 ## Webhook
 
