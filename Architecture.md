@@ -61,9 +61,65 @@ HTTP/1.1 200 OK
 
 ### Authorized keys for submitting bug reports
 
-@@here documentation about all the keys we accept and their formats@@
+(2019-01-10 In progress. This will disappear when we finished documenting all the keys.)
+
+"Status: **Mandatory**" here means that the parameter is required for the form to be submitted by the user even if not given initially by the reporter client. 
 
 
+* **url**: The URL of the page being reported. 
+  * Status: **Mandatory**
+  * Constraints: string. No leading or trailing space. Starts with `http` or `https`.
+  * Example: `"url": "https://twitter.com/search?f=tweets&vertical=default&q=%40webcompat&src=typd"`
+* **src**: The source of the report
+  * Status: **Mandatory**
+  * Constraints: string. Controlled list of keywords (see #2546)
+    * `desktop-reporter` (from the report site issue button on Desktop)
+    * `mobile-reporter` (from the report site issue button on Android)
+    * `addon-reporter` (from webcompat addon install)
+    * `web` (directly from the website)
+   * Effects: Add a `<!-- @reported_with: desktop-reporter -->` inside the GitHub issue body.
+   * Example: `"src": "desktop-reporter"`
+
+
+
+
+### Issue body sent to GitHub for storage
+
+This is an [example of issue body](https://webcompat.com/issues/17605) as posted on [GitHub](https://github.com/webcompat/web-bugs/issues/17605) by webcompat.com (slightly modified for the example).
+
+```
+<!-- @browser: Firefox 63.0 -->
+<!-- @ua_header: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.13; rv:62.0) Gecko/20100101 Firefox/62.0 -->
+<!-- @reported_with: desktop-reporter -->
+<!-- @extra_labels: type-stylo, type-media -->
+
+**URL**: http://penang-hokkien.gitlab.io/
+
+**Browser / Version**: Firefox 63.0
+**Operating System**: Mac OS X 10.13
+**Tested Another Browser**: Yes
+
+**Problem type**: Design is broken
+**Description**: The round button for the chinese language selector is broken
+**Steps to Reproduce**:
+1. Go to http://penang-hokkien.gitlab.io/
+2. Just look at the button.
+
+* Firefox and Safari at first load display an oval on the side.
+* Chrome gets it right at first load.
+* Firefox gets it right if resizing the window (repaint)
+* Safari never changes.
+
+Screenshot:
+Top Firefox
+Middle Safari
+Bottom Chrome
+[![Screenshot Description](https://webcompat.com/uploads/2018/7/a9c661df-5edf-4ac6-94a5-7b314ff1d09a-thumb.jpg)](https://webcompat.com/uploads/2018/7/a9c661df-5edf-4ac6-94a5-7b314ff1d09a.jpg)
+
+
+
+_From [webcompat.com](https://webcompat.com/) with ❤️_
+```
 
 ## Webhook
 
