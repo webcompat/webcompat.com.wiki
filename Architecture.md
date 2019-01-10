@@ -24,8 +24,41 @@ Browser -> "webcompat API": HTTP XHR Request [by JS on client]
 
 ## API description
 
-* Old way: [API with parameters URL](https://github.com/webcompat/webcompat.com/issues/2525#issuecomment-403676858)
-* New way: @@todo@@
+There are two different post to create a new bug report on webcompat.com. Both cases involves that the user accepts through a final step to create the issue. This is important for privacy reasons.
+
+### URL with parameter (Deprecated)
+
+It takes basically an [API with parameters URL](https://github.com/webcompat/webcompat.com/issues/2525#issuecomment-403676858)
+
+```
+https://webcompat.com/issues/new?src=desktop-reporter&label=type-media&label=type-stylo&url=https://url.example.com/
+```
+
+will return an HTML page pre-populated with parameters ready to be submitted by the user.
+
+### HTTP POST with a JSON body  (Recommended)
+
+```http
+POST /issues/new HTTP/1.1
+Accept: application/json, */*
+Content-Length: 45
+Content-Type: application/json
+User-Agent: something
+
+{
+    "src": "web", 
+    "url": "https://example.com/"
+}
+```
+
+The list of acceptable keywords is the same than in the [case of URL parameters](https://github.com/webcompat/webcompat.com/issues/2525#issuecomment-403676858).
+This will return a web page pre-populated with parameters that the user can submit. 
+
+
+```http
+HTTP/1.1 200 OK
+```
+
 
 ## Webhook
 
