@@ -77,9 +77,32 @@ HTTP/1.1 200 OK
     * `mobile-reporter` (from the report site issue button on Android)
     * `addon-reporter` (from webcompat addon install)
     * `web` (directly from the website)
-   * Effects: Add a `<!-- @reported_with: desktop-reporter -->` inside the GitHub issue body.
-   * Example: `"src": "desktop-reporter"`
-
+  * Effects: Add a `<!-- @reported_with: desktop-reporter -->` inside the GitHub issue body.
+  * Example: `"src": "desktop-reporter"`
+* **description**: A short summary of the issue
+  * Status: **Mandatory**
+  * Constraints: string. Will be limited to n characters (see #2629)
+  * Example: `"description": "The round button for the chinese language selector is broken"`
+* **problem_type**: category of issues
+  * Status: **Mandatory**
+  * Constraints: string. One of these keys:
+    * `detection_bug`: Desktop site instead of mobile site
+    * `site_bug`: Site is not usable
+    * `layout_bug`: Design is broken
+    * `video_bug`: Video or audio doesn't play
+    * `unknown_bug`: Something else
+  * Example: `"problem_type": "unknown_bug"`
+* **label**: labels used to qualify the project
+  * Status: **Optional**
+  * Constraints: string. @@need to double check the way we do that with JSON@@
+  * Effects: Add a label to the issue
+  * Example: `"label": "type-media"`
+* **steps_reproduce**: long description on how to reproduce the bug.
+  * Status: **Optional**
+  * Constraints: string. Markdown ok.
+  * Example: `"steps_reproduce": "blah blah"`
+* **browser**: os name
+* **os**: OS name
 
 
 
