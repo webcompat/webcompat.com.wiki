@@ -59,6 +59,11 @@ This will return a web page pre-populated with parameters that the user can subm
 HTTP/1.1 200 OK
 ```
 
+### Authorized keys for submitting bug reports
+
+@@here documentation about all the keys we accept and their formats@@
+
+
 
 ## Webhook
 
