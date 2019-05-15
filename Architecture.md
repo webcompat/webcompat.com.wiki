@@ -92,11 +92,16 @@ HTTP/1.1 200 OK
     * `video_bug`: Video or audio doesn't play
     * `unknown_bug`: Something else
   * Example: `"problem_type": "unknown_bug"`
-* **label**: labels used to qualify the project
+* **extra_label**: (HTTP POST only. JSON Payload) labels used to qualify the project
   * Status: **Optional**
-  * Constraints: string. @@need to double check the way we do that with JSON@@
-  * Effects: Add a label to the issue
-  * Example: `"label": "type-media"`
+  * Constraints: Array.
+  * Effects: Add a series of labels to the issue
+  * Example: `"extra_label": ["type-media", …]`
+* **label**: (HTTP GET only. URL parameter) label used to qualify the project
+  * Status: **Optional**
+  * Constraints: string.
+  * Effects: Add this specific label to the issue
+  * Example: `&label=type-fastclick`
 * **steps_reproduce**: long description on how to reproduce the bug.
   * Status: **Optional**
   * Constraints: string. Markdown ok.
