@@ -5,3 +5,21 @@ The Web site used to collect these issues is developed using the Flask framework
 
 * [Architecture of Webcompat.com](Architecture)
 * [Internal Dependencies of Webcompat.com](http://www.la-grange.net/2018/01/17/webcompat.pdf) (January 2018, 17 generated with snakefood)
+
+== Some historical notes ==
+
+* 2013-12-13 First commit  
+```
+commit 782e9c1ddc4dccb3ebd7063d55a2a57c1c81b776
+Author: Mike Taylor <miket@mozilla.com>
+Date:   2013-12-13 13:44:40 -0800
+
+    Initial commit
+```
+* 2014-04-22 first reported issue
+* 2014-06-05 100 issues
+* 2015-04-27 1000 issues
+* 2017-09-16 10000 issues
+* 2017-10-30 Switch to milestones instead of labels for status
+* 2018-10-18 20000 issues
+* 2019-04-25 30000 issues
