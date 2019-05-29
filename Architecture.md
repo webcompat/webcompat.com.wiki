@@ -92,11 +92,11 @@ HTTP/1.1 200 OK
     * `video_bug`: Video or audio doesn't play
     * `unknown_bug`: Something else
   * Example: `"problem_type": "unknown_bug"`
-* **extra_label**: (HTTP POST only. JSON Payload) labels used to qualify the project
+* **extra_labels**: (HTTP POST only. JSON Payload) labels used to qualify the project
   * Status: **Optional**
   * Constraints: Array.
   * Effects: Add a series of labels to the issue
-  * Example: `"extra_label": ["type-media", …]`
+  * Example: `"extra_labels": ["type-media", …]`
 * **label**: (HTTP GET only. URL parameter) label used to qualify the project
   * Status: **Optional**
   * Constraints: string.
