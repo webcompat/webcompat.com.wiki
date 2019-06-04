@@ -18,9 +18,13 @@ Date:   2013-12-13 13:44:40 -0800
     Initial commit
 ```
 * 2014-04-22 first reported issue
+* 2014-05-28 [Design v1](https://github.com/webcompat/webcompat.com/issues/128)
 * 2014-06-05 100 issues
 * 2015-04-27 1000 issues
 * 2017-09-16 10000 issues
 * 2017-10-30 Switch to milestones instead of labels for status
+* 2018-03-31 [Redesign v2](https://github.com/webcompat/webcompat.com/pull/2039) 
 * 2018-10-18 20000 issues
 * 2019-04-25 30000 issues
+* 2019-05-01 Adding [detection of engine-gecko](https://github.com/webcompat/webcompat.com/issues/2856)
+* 2019-06-01 Adding [detection of marfeel, fastclick and mobify framework](Frameworks-Detection)
